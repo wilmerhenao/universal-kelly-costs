@@ -51,4 +51,6 @@ The full proofs of Theorems 13 and 17 remain in the paper. [Axioms.lean](lean/Ke
 
 ## Citation
 
-Please cite the paper and include the [repository URL](https://github.com/wilmerhenao/universal-kelly-costs) and the commit used for replication. Run `git rev-parse HEAD` to identify the exact revision.
+Henao, Wilmer Emisser (2026). *Universally Consistent Portfolio Selection With Proportional Transaction Costs*. Working paper.
+
+[Replication code and Lean proofs (`fb685ec`)](https://github.com/wilmerhenao/universal-kelly-costs/tree/fb685ec567e920a2fb2eeb9604447374334f6cb1)
